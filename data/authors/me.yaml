@@ -19,7 +19,7 @@ bio: |
   I work on Geometric Deep Learning and 3D Vision, developing self-supervised architectures to
   understand complex industrial 3D models.</p>
 
-  <p>Currently working on Computational Manufacturing: using geometric deep learning to understand the shape of
+  <p>I'm working on Computational Manufacturing: using geometric deep learning to understand the shape of
   3D CAD parts, especially B-Reps, and turn target geometry into the manufacturing operations needed
   to produce it.</p>
 
@@ -88,7 +88,6 @@ education:
     summary: |
       - Research-oriented Master's in Applied Mathematics, Learning, and Modeling.
       - **Key courses:** Reinforcement Learning · Advanced Machine Learning · Advanced Statistics · Deep Learning for Computer Vision · 3D Vision · LLM for Code and Proof · Kernel Methods · Optimal Transport · Representation Learning
-      - **Ranked 7th**
 
   - degree: M.S. in Applied Mathematics and A.I.
     institution: Télécom Paris, Institut Polytechnique de Paris
@@ -100,7 +99,6 @@ education:
     summary: |
       - **Artificial Intelligence & Signal Processing:** Machine Learning, Deep Learning (CNN, Transformers, GANs, VAE), Optimization, Statistics (Linear Models), Audio & Speech Processing, Time-Series Analysis.
       - **Applied Mathematics & Probability:** Martingales, Markov Chains, Stochastic Processes (Brownian Motion, Poisson), Numerical Analysis, Statistical Learning.
-      - **GPA 3.94 / 4.00**
 
   - degree: B.S. in Mathematics and Computer Science
     institution: Télécom Paris, Institut Polytechnique de Paris
@@ -112,7 +110,6 @@ education:
     summary: |
       - A highly selective French Engineering School (Top 5), Télécom Paris is considered to be the leading French school in Computer Science.
       - Fundamental curriculum in Mathematics, Computer Science and Physics preparing for the Master of Science in Engineering.
-      - **GPA 3.82 / 4.00**
 
 skills:
   - name: Programming
